@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TextPilot AI</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>TextPilot AI</h1>
+      <p>Skriv eller klistra in text nedan, välj åtgärd och tryck på Kör.</p>
+
+      <textarea id="inputText" placeholder="Skriv din text här..."></textarea>
+
+      <div class="controls">
+        <select id="mode">
+          <option value="improve">Förbättra</option>
+          <option value="summarize">Sammanfatta</option>
+        </select>
+        <button id="submitBtn">Kör</button>
+      </div>
+
+      <div id="status" class="status"></div>
+
+      <h2>Resultat</h2>
+      <pre id="result" class="result"></pre>
+    </div>
+
+    <script src="/static/script.js"></script>
+  </body>
+</html>

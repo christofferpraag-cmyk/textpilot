@@ -1,0 +1,14 @@
+"""
+Legacy runner kept for compatibility. Use the WSGI entrypoint `wsgi.py` for production
+and `gunicorn wsgi:app` or the provided Dockerfile.
+"""
+from textpilot import create_app
+
+
+def main():
+    app = create_app()
+    app.run(host="0.0.0.0", port=5000, debug=False)
+
+
+if __name__ == "__main__":
+    main()
